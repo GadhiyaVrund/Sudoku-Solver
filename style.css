@@ -1,0 +1,110 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #cfffe2;
+  color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  background-color: #000000;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #A2D5C6;
+}
+
+#grid-container {
+  display: grid;
+  grid-template-columns: repeat(9, 42px);
+  gap: 0;
+  margin-bottom: 20px;
+  justify-content: center;
+  background-color: #505050;
+  padding: 6px;
+  padding-right: 8px;
+  border-radius: 12px;
+}
+
+#grid-container input {
+  width: 40px;
+  height: 40px;
+  text-align: center;
+  font-size: 18px;
+  background-color: #eeeeee;
+  color: #333;
+  border: 1px solid #aaa;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+/* Add extra spacing to simulate 3x3 box separation */
+.right-border {
+  margin-right: 8px;
+}
+
+.bottom-border {
+  margin-bottom: 8px;
+}
+#grid-container input:focus {
+  border: 1px solid #A2D5C6;
+  background-color: #e0f7fa;
+}
+
+/* Add bold borders for 3x3 boxes */
+#grid-container input:nth-child(3n) {
+  border-right: 2px solid #333;
+}
+#grid-container input:nth-child(n + 19):nth-child(-n + 27),
+#grid-container input:nth-child(n + 46):nth-child(-n + 54) {
+  border-bottom: 2px solid #333;
+}
+
+/* Also round grid corners */
+#grid-container input:first-child {
+  border-top-left-radius: 10px;
+}
+#grid-container input:nth-child(9) {
+  border-top-right-radius: 10px;
+}
+#grid-container input:nth-child(73) {
+  border-bottom-left-radius: 10px;
+}
+#grid-container input:nth-child(81) {
+  border-bottom-right-radius: 10px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #A2D5C6;
+  color: #121212;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #a0e8d3;
+}
+
+#errmsg {
+  color: #ef5350;
+  font-weight: bold;
+  margin-top: 15px;
+}
